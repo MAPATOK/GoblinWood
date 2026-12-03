@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ГОБЛИНВУД — сборки</title>
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; min-height: 100vh; padding: 48px 22px 72px;
+    background: radial-gradient(1200px 700px at 50% -10%, #24301d 0%, #141a12 45%, #0b0f0a 100%);
+    color: #e8ead8; font: 16px/1.55 "Segoe UI", Roboto, system-ui, sans-serif; }
+  .wrap { max-width: 860px; margin: 0 auto; }
+  .eyebrow { letter-spacing: .22em; text-transform: uppercase; font-size: 12px; color: #93a878; }
+  h1 { margin: 6px 0 10px; font-size: clamp(29px, 5vw, 46px); line-height: 1.1; }
+  h1 .ver { color: #b7e061; }
+  .sub { margin: 0; color: #a9b39a; max-width: 62ch; }
+  .cards { display: grid; gap: 12px; grid-template-columns: 1fr; margin-top: 26px; }
+  .card { display: flex; align-items: center; gap: 14px; padding: 14px 18px;
+    border: 1px solid #2c3524; border-radius: 14px; background: #1a2117;
+    color: inherit; text-decoration: none; }
+  .card:hover { border-color: #b7e061; }
+  .card.primary { border-color: #b7e061; background: #202a17; }
+  .badge { flex: 0 0 auto; font-size: 12px; padding: 4px 10px; border-radius: 999px;
+    border: 1px solid #4a5a38; color: #c9d8a8; white-space: nowrap; }
+  .card.primary .badge { background: #b7e061; color: #1a2117; border-color: #b7e061; font-weight: 600; }
+  .t { font-weight: 600; }
+  .t .codename { color: #b7e061; }
+  .d { color: #a9b39a; font-size: 14px; }
+  h2 { margin: 40px 0 6px; font-size: 20px; }
+  .note { color: #8d977f; font-size: 13px; margin: 4px 0 0; }
+  .foot { margin-top: 48px; color: #6f7a62; font-size: 13px; }
+  a.plain { color: #b7e061; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="eyebrow">Готовые сборки</div>
+  <h1>ГОБЛИНВУД <span class="ver">0.20.0</span> — «РПГ-ядро»</h1>
+  <p class="sub">Одиночная браузерная песочница: процедурный лес, реки и горы,
+  гоблинские лагеря, гномьи обозы и ночные атаки. Последний выпуск — справа,
+  предыдущие лежат zip-архивами.</p>
+  <div class="cards">
+    <a class="card" href="0.20.0/index.html" download>
+      <span class="badge">Играть</span>
+      <span><span class="t">index.html</span><br><span class="d">Открыть прямо здесь — сборка последней версии.</span></span>
+    </a>
+    <a class="card" href="0.20.0/Goblinwood-0.20.0-download.zip" download>
+      <span class="badge">Игроку</span>
+      <span><span class="t">Goblinwood-0.20.0-download.zip</span><br><span class="d">html + заметки, распаковал — открыл в браузере.</span></span>
+    </a>
+    <a class="card" href="0.20.0/Goblinwood-0.20.0-GitHub-Pages.zip" download>
+      <span class="badge">GitHub</span>
+      <span><span class="t">Goblinwood-0.20.0-GitHub-Pages.zip</span><br><span class="d">Один index.html — в корень репозитория, Pages → Deploy from a branch.</span></span>
+    </a>
+    <a class="card" href="0.20.0/Goblinwood-0.20.0-source.zip" download>
+      <span class="badge">Исходники</span>
+      <span><span class="t">Goblinwood-0.20.0-source.zip</span><br><span class="d">Без node_modules, dist и проб.</span></span>
+    </a>
+    <a class="card" href="0.20.0/RELEASE_NOTES-0.20.0.md" download>
+      <span class="badge">Заметки</span>
+      <span><span class="t">RELEASE_NOTES-0.20.0.md</span><br><span class="d">Что изменилось в этом выпуске.</span></span>
+    </a>
+  </div>
+
+  <h2>Предыдущие выпуски</h2>
+  <p class="note">Сборки старых выпусков хранятся в Google Drive — папка «ГОБЛИНВУД/releases»; заметки всех версий — в docs/releases проекта.</p>
+  <div class="cards">
+    <a class="card" href="0.19.0/Goblinwood-0.19.0-GitHub-Pages.zip" download>
+      <span class="badge">0.19.0</span>
+      <span><span class="t">«Надёжность»</span><br><span class="d">html внутри архива — распаковать и открыть; · <a class="plain" href="0.19.0/Goblinwood-0.19.0-source.zip">исходники</a> · <a class="plain" href="0.19.0/RELEASE_NOTES-0.19.0.md">заметки</a></span></span>
+    </a>
+    <div class="card">
+      <span class="badge">0.18.0</span>
+      <span><span class="t">«Разговор»</span><br><span class="d">сборка — в Google Drive (ГОБЛИНВУД/releases) · <a class="plain" href="../game/docs/releases/RELEASE_NOTES-0.18.0.md">заметки</a></span></span>
+    </div>
+    <div class="card">
+      <span class="badge">0.17.0</span>
+      <span><span class="t">«Честный обоз»</span><br><span class="d">сборка — в Google Drive (ГОБЛИНВУД/releases) · <a class="plain" href="../game/docs/releases/RELEASE_NOTES-0.17.0.md">заметки</a></span></span>
+    </div>
+    <div class="card">
+      <span class="badge">0.16.2</span>
+      <span><span class="t">«Своё лицо»</span><br><span class="d">сборка — в Google Drive (ГОБЛИНВУД/releases) · <a class="plain" href="../game/docs/releases/RELEASE_NOTES-0.16.2.md">заметки</a></span></span>
+    </div>
+    <div class="card">
+      <span class="badge">0.16.1</span>
+      <span><span class="t">«Кто ты — исправление»</span><br><span class="d">сборка — в Google Drive (ГОБЛИНВУД/releases) · <a class="plain" href="../game/docs/releases/RELEASE_NOTES-0.16.1.md">заметки</a></span></span>
+    </div>
+    <div class="card">
+      <span class="badge">0.16.0</span>
+      <span><span class="t">«Кто ты»</span><br><span class="d">сборка — в Google Drive (ГОБЛИНВУД/releases) · <a class="plain" href="../game/docs/releases/RELEASE_NOTES-0.16.0.md">заметки</a></span></span>
+    </div>
+    <div class="card">
+      <span class="badge">0.15.0</span>
+      <span><span class="t">«Постройки растут постепенно»</span><br><span class="d">сборка — в Google Drive (ГОБЛИНВУД/releases) · <a class="plain" href="../game/docs/releases/RELEASE_NOTES-0.15.0.md">заметки</a></span></span>
+    </div>
+    <div class="card">
+      <span class="badge">0.14.1</span>
+      <span><span class="t">«Goblinwood 0.14.1 — «Свои руки», вторая редакция»</span><br><span class="d">сборка — в Google Drive (ГОБЛИНВУД/releases) · <a class="plain" href="../game/docs/releases/RELEASE_NOTES-0.14.1.md">заметки</a></span></span>
+    </div>
+    <div class="card">
+      <span class="badge">0.14.0</span>
+      <span><span class="t">«Свои руки»</span><br><span class="d">сборка — в Google Drive (ГОБЛИНВУД/releases) · <a class="plain" href="../game/docs/releases/RELEASE_NOTES-0.14.0.md">заметки</a></span></span>
+    </div>
+    <div class="card">
+      <span class="badge">0.13.6</span>
+      <span><span class="t">«Своя скорость»</span><br><span class="d">сборка — в Google Drive (ГОБЛИНВУД/releases) · <a class="plain" href="../game/docs/releases/RELEASE_NOTES-0.13.6.md">заметки</a></span></span>
+    </div>
+    <div class="card">
+      <span class="badge">0.13.5</span>
+      <span><span class="t">«Тычок, ладонь и рыба»</span><br><span class="d">сборка — в Google Drive (ГОБЛИНВУД/releases) · <a class="plain" href="../game/docs/releases/RELEASE_NOTES-0.13.5.md">заметки</a></span></span>
+    </div>
+    <div class="card">
+      <span class="badge">0.13.4</span>
+      <span><span class="t">«Что видно и что слышно»</span><br><span class="d">сборка — в Google Drive (ГОБЛИНВУД/releases) · <a class="plain" href="../game/docs/releases/RELEASE_NOTES-0.13.4.md">заметки</a></span></span>
+    </div>
+    <div class="card">
+      <span class="badge">0.13.3</span>
+      <span><span class="t">«Честный караван»</span><br><span class="d">сборка — в Google Drive (ГОБЛИНВУД/releases) · <a class="plain" href="../game/docs/releases/RELEASE_NOTES-0.13.3.md">заметки</a></span></span>
+    </div>
+    <div class="card">
+      <span class="badge">0.13.2</span>
+      <span><span class="t">«Две карты, четыре границы»</span><br><span class="d">сборка — в Google Drive (ГОБЛИНВУД/releases) · <a class="plain" href="../game/docs/releases/RELEASE_NOTES-0.13.2.md">заметки</a></span></span>
+    </div>
+    <div class="card">
+      <span class="badge">0.13.1</span>
+      <span><span class="t">«Открытая граница»</span><br><span class="d">сборка — в Google Drive (ГОБЛИНВУД/releases) · <a class="plain" href="../game/docs/releases/RELEASE_NOTES-0.13.1.md">заметки</a></span></span>
+    </div>
+    <div class="card">
+      <span class="badge">0.13.0</span>
+      <span><span class="t">«За столбом»</span><br><span class="d">сборка — в Google Drive (ГОБЛИНВУД/releases) · <a class="plain" href="../game/docs/releases/RELEASE_NOTES-0.13.0.md">заметки</a></span></span>
+    </div>
+    <div class="card">
+      <span class="badge">0.12.2</span>
+      <span><span class="t">«Скалы и берлоги»</span><br><span class="d">сборка — в Google Drive (ГОБЛИНВУД/releases) · <a class="plain" href="../game/docs/releases/RELEASE_NOTES-0.12.2.md">заметки</a></span></span>
+    </div>
+    <div class="card">
+      <span class="badge">0.12.1</span>
+      <span><span class="t">«ГОБЛИНВУД 0.12.1 · Двое в чаще»</span><br><span class="d">сборка — в Google Drive (ГОБЛИНВУД/releases) · <a class="plain" href="../game/docs/releases/RELEASE_NOTES-0.12.1.md">заметки</a></span></span>
+    </div>
+    <div class="card">
+      <span class="badge">0.12.0</span>
+      <span><span class="t">«ГОБЛИНВУД 0.12.0 · Хозяин леса»</span><br><span class="d">сборка — в Google Drive (ГОБЛИНВУД/releases) · <a class="plain" href="../game/docs/releases/RELEASE_NOTES-0.12.0.md">заметки</a></span></span>
+    </div>
+    <div class="card">
+      <span class="badge">0.11.3</span>
+      <span><span class="t">«Карта и руки»</span><br><span class="d">сборка — в Google Drive (ГОБЛИНВУД/releases) · <a class="plain" href="../game/docs/releases/RELEASE_NOTES-0.11.3.md">заметки</a></span></span>
+    </div>
+    <div class="card">
+      <span class="badge">0.11.2</span>
+      <span><span class="t">«Дозор и огонь»</span><br><span class="d">сборка — в Google Drive (ГОБЛИНВУД/releases) · <a class="plain" href="../game/docs/releases/RELEASE_NOTES-0.11.2.md">заметки</a></span></span>
+    </div>
+    <div class="card">
+      <span class="badge">0.11.1</span>
+      <span><span class="t">«Глубины — патч по пяти багам»</span><br><span class="d">сборка — в Google Drive (ГОБЛИНВУД/releases) · <a class="plain" href="../game/docs/releases/RELEASE_NOTES-0.11.1.md">заметки</a></span></span>
+    </div>
+    <div class="card">
+      <span class="badge">0.11.0</span>
+      <span><span class="t">«ГОБЛИНВУД — 0.11.0 «Глубины»»</span><br><span class="d">сборка — в Google Drive (ГОБЛИНВУД/releases) · <a class="plain" href="../game/docs/releases/RELEASE_NOTES-0.11.0.md">заметки</a></span></span>
+    </div>
+  </div>
+
+  <h2>Глубокий архив</h2>
+  <div class="cards">
+    <div class="card">
+      <span class="badge">0.11.0–0.13.5</span>
+      <span><span class="t">archive-0.11-0.13.5.zip</span><br><span class="d">13 выпусков, внутри те же папки: 0.11.0 «Глубины» … 0.13.5 «Тычок, ладонь и рыба». Хранится в Google Drive (ГОБЛИНВУД/releases).</span></span>
+    </div>
+  </div>
+
+  <p class="foot">Каталог собран 2026-12-03 скриптом <code>releases/build-index.py</code>.
+  Как устроен код — <a class="plain" href="../game/ARCHITECTURE.md">ARCHITECTURE.md</a>,
+  хронология — <a class="plain" href="../game/docs/releases/">docs/releases/</a>.</p>
+</div>
+</body>
+</html>
